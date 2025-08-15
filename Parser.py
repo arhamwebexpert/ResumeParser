@@ -90,5 +90,5 @@ def parse_resume_with_sections(pdf_path, output_json="parsed_results.json"):
 
 
 if __name__ == "__main__":
-    pdf_path = "Maha B.pdf"
+    pdf_path = "MUHAMMAD_HUZAIFA_KHAN.pdf"
     parse_resume_with_sections(pdf_path)
